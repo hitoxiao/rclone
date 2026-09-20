@@ -1,0 +1,23 @@
+backend: 139
+name: China Mobile Cloud (139 Yun)
+tier: Tier 3
+maintainers: External
+features_score: 2
+integration_tests: Untested
+data_integrity: Hash
+performance: Low
+adoption: Rare
+docs: Full
+security: Medium
+virtual: false
+remote: 'Test139:'
+features:
+- CanHaveEmptyDirectories
+- Copy
+- DirCacheFlush
+- DirMove
+- Move
+- Purge
+hashes:
+- sha256
+precision: 3153600000000000000
